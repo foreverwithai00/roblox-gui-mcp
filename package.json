@@ -1,0 +1,24 @@
+{
+  "name": "roblox-gui-mcp",
+  "version": "0.1.0",
+  "description": "Open-source MCP server for generating native Roblox Studio .rbxmx ScreenGui XML & Luau scripts from Cursor or Claude Desktop (powered by forgeguiai.com).",
+  "type": "module",
+  "bin": {
+    "roblox-gui-mcp": "./index.mjs"
+  },
+  "files": ["index.mjs", "README.md"],
+  "scripts": {
+    "start": "node ./index.mjs",
+    "test": "node --test ./test.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": ["mcp", "roblox", "rbxmx", "screengui", "luau", "game-dev"],
+  "license": "MIT",
+  "homepage": "https://forgeguiai.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/foreverwithai00/roblox-gui-mcp.git"
+  }
+}
