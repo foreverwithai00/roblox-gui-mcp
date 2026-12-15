@@ -47,6 +47,17 @@ node --test ./test.mjs
 
 - `generate_roblox_rbxmx`: Takes a natural-language UI prompt (Shop, RPG Inventory, Simulator HUD, Pet Hatch, Daily Rewards, Settings, Game Pass Store) and optional `includeLuauScript` flag, returning valid Roblox XML v4 (`.rbxmx`) ready to drag into `StarterGui`.
 
+## Glama MCP Server Listing
+
+<a href="https://glama.ai/mcp/servers/foreverwithai00/roblox-gui-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/foreverwithai00/roblox-gui-mcp/badge" alt="roblox-gui-mcp MCP server" />
+</a>
+
+Visit the [Glama MCP server listing](https://glama.ai/mcp/servers/foreverwithai00/roblox-gui-mcp) to:
+
+- browse the server's tools and check its quality score
+- test the server online using [MCP Inspector](https://glama.ai/mcp/inspector)
+
 ## License
 
 MIT
